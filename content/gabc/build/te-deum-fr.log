@@ -1,4 +1,4 @@
-This is LuaHBTeX, Version 1.18.0 (TeX Live 2024)  (format=lualatex 2024.7.18)  31 DEC 2026 14:26
+This is LuaHBTeX, Version 1.18.0 (TeX Live 2024)  (format=lualatex 2024.7.18)  31 DEC 2026 17:06
  restricted system commands enabled.
 **te-deum-fr.tex
 (./te-deum-fr.tex
@@ -749,12 +749,12 @@ Package fontspec Info: Font family 'PlantinStd-Light(1)' created for font
 (fontspec)             - 'small caps'  (m/sc) with NFSS spec.: 
 
 \gregoLineDepth=\dimen276
-Module gregoriotex Info: greciliae-hole : gre@font@variant@C : rescaling grecili
-ae-hole to 1500000.0 on input line 44
 Module gregoriotex Info: greciliae : gre@font@variant@A : rescaling greciliae to
  1500000.0 on input line 44
 Module gregoriotex Info: greciliae-hollow : gre@font@variant@B : rescaling greci
 liae-hollow to 1500000.0 on input line 44
+Module gregoriotex Info: greciliae-hole : gre@font@variant@C : rescaling grecili
+ae-hole to 1500000.0 on input line 44
 )
 (../../process/tex2pdf/glib/page-crop.tex
 (/usr/local/texlive/2024/texmf-dist/tex/latex/wrapfig/wrapfig.sty
@@ -929,8 +929,8 @@ Package pdflscape Info: Auto-detected driver: pdftex on input line 81.
 * \@reversemarginfalse
 * (1in=72.27pt=25.4mm, 1cm=28.453pt)
 
-Module gregoriotex Info: Processing gabc snippet... on input line 73
-Module gregoriotex Info: will use gregorio on input line 73
+Module gregoriotex Info: Processing gabc snippet... on input line 83
+Module gregoriotex Info: will use gregorio on input line 83
 Removing  `luaotfload.harf.finalize_vlist' from `post_linebreak_filter'.
 Removing  `Hook after line break' from `post_linebreak_filter'.
 Inserting `gregoriotex.post_linebreak' in `post_linebreak_filter'.
@@ -939,8 +939,13 @@ Inserting `Hook after line break' in `post_linebreak_filter'.
 Removing  `Babel.hyphenate' from `hyphenate'.
 Inserting `gregoriotex.disable_hyphenation' in `hyphenate'.
 Inserting `Babel.hyphenate' in `hyphenate'.
-Underfull \hbox (badness 8038) in paragraph at lines 7--3958
+Underfull \hbox (badness 8038) in paragraph at lines 7--3968
 [] [] [][] [][][] [][][] [][][] [][][][][][][]
+ []
+
+
+Underfull \hbox (badness 1496) in paragraph at lines 7--3968
+[][][][] [][][] [][][] [][][] [][][] [][][] [][][][][][] []  [] []
  []
 
 [1
@@ -948,9 +953,9 @@ Underfull \hbox (badness 8038) in paragraph at lines 7--3958
 {/usr/local/texlive/2024/texmf-var/fonts/map/pdftex/updmap/pdftex.map}]
 [2] [3] [4] [5] [6] [7] [8] [9] [10] [11] [12] [13] [14] [15] [16] [17]
 [18] [19] [20] [21] [22] [23] [24] [25] [26] [27] [28] [29] [30] [31] [32]
-[33] [34] [35] [36]
+[33] [34] [35] [36] [37] [38]
 Removing  `gregoriotex.post_linebreak' from `post_linebreak_filter'.
-Removing  `gregoriotex.disable_hyphenation' from `hyphenate'. [37] [38] (./buil
+Removing  `gregoriotex.disable_hyphenation' from `hyphenate'. [39] [40] (./buil
 d/te-deum-fr.aux)
  ***********
 LaTeX2e <2023-11-01> patch level 1
@@ -959,23 +964,24 @@ L3 programming layer <2024-02-20>
 )
 
 Here is how much of LuaTeX's memory you used:
- 25819 strings out of 476447
- 381514,1977958 words of node,token memory allocated
+ 25821 strings out of 476447
+ 381510,1977958 words of node,token memory allocated
  1862 words of node memory still in use:
    18 hlist, 3 vlist, 11 rule, 1 local_par, 13 glue, 15 kern, 12 penalty, 25 gly
 ph, 352 attribute, 66 glue_spec, 42 attribute_list, 1 write, 1 user_defined node
 s
-   avail lists: 1:2,2:62932,3:4884,4:57,5:7329,6:562,7:7565,9:9569,10:53,11:16
- 47647 multiletter control sequences out of 65536+600000
- 50 fonts using 7963119 bytes
- 84i,5n,106p,651b,230s stack positions out of 10000i,1000n,20000p,200000b,200000s
+   avail lists: 1:2,2:63312,3:4884,4:37,5:7364,6:566,7:7362,8:1,9:9659,10:32,11:
+18
+ 47649 multiletter control sequences out of 65536+600000
+ 51 fonts using 8058007 bytes
+ 84i,10n,106p,651b,232s stack positions out of 10000i,1000n,20000p,200000b,200000s
 </Users/ljw/Library/Fonts/PlantinStd-LightItalic.otf></Users/ljw/Library/Fonts/P
 lantinStd-Light.otf></usr/local/texlive/2024/texmf-dist/fonts/truetype/public/gr
 egoriotex/greciliae.ttf></Users/ljw/Library/Fonts/Sabon.ttf>
-Output written on te-deum-fr.pdf (38 pages, 44030 bytes).
+Output written on te-deum-fr.pdf (40 pages, 47593 bytes).
 
-PDF statistics: 151 PDF objects out of 1000 (max. 8388607)
- 98 compressed objects within 1 object stream
+PDF statistics: 158 PDF objects out of 1000 (max. 8388607)
+ 102 compressed objects within 2 object streams
  0 named destinations out of 1000 (max. 131072)
  1 words of extra memory for PDF output out of 10000 (max. 100000000)
 
