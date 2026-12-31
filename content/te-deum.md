@@ -6,7 +6,7 @@
 
 ![](te-deum)
 $
-\addtopline
+\beginspace
 Ô Dieu ! nous vous louons : Ô Seigneur ! nous vous glorifions.§
 Père éternel, la terre entière vous révère.§
 Tous les anges, les Cieux et toutes les Puissances,§
@@ -57,7 +57,7 @@ $\R Et que mon cri parvienne jusqu’à vous.§$
 $\V Le Seigneur soit avec vous.§$
 $\R Et avec votre esprit.$
 
-#### Orémus {Oratio}
+#### Orémus. {Oratio}
 
 :Deus, cuius misericórdiæ non est númerus, et bonitátis infinítus est thesáurus : †
 piíssimæ maiestáti tuæ pro collátis donis grátias ágimus, tuam semper cleméntiam exorántes ;~\*
