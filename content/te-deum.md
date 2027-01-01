@@ -59,7 +59,7 @@ $\R Et avec votre esprit.$
 
 #### Orémus. {Oratio}
 
-:Deus, cuius misericórdiæ non est númerus, et bonitátis infinítus est thesáurus : †
+:Deus, cuius misericórdiæ non est númerus, et bonitátis infinítus est thesáurus :~†
 piíssimæ maiestáti tuæ pro collátis donis grátias ágimus, tuam semper cleméntiam exorántes ;~\*
 ut, qui peténtibus postuláta concédis, eósdem non déserens, ad prǽmia futúra dispónas.
 Per Christum Dóminum nostrum.§
